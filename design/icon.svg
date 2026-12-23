@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="10" y="10" width="492" height="492" rx="112" fill="#13112B" stroke="#2A2650" stroke-width="2"/>
+  <!-- Gauge arc: green until 75%, amber to 90%, red above (matches the status bar colours). -->
+  <g fill="none" stroke-width="44" stroke-linecap="butt">
+    <path d="M 106 330 A 150 150 0 0 1 362.07 223.93" stroke="#3FB950"/>
+    <path d="M 362.07 223.93 A 150 150 0 0 1 397.21 279.6" stroke="#F59E0B"/>
+    <path d="M 397.21 279.6 A 150 150 0 0 1 406 330" stroke="#F85149"/>
+  </g>
+  <!-- Needle at roughly 40% used. -->
+  <line x1="256" y1="330" x2="207" y2="210" stroke="#E6EDF3" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="256" cy="330" r="26" fill="#E6EDF3"/>
+  <!-- Stacked coins: the prepaid wallet balance. -->
+  <g fill="#FACC15" stroke="#13112B" stroke-width="6">
+    <ellipse cx="256" cy="430" rx="54" ry="16"/>
+    <ellipse cx="256" cy="414" rx="54" ry="16"/>
+    <ellipse cx="256" cy="398" rx="54" ry="16"/>
+  </g>
+</svg>
